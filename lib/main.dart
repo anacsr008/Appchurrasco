@@ -198,7 +198,6 @@ class ChurrascoApp extends StatefulWidget {
                     color:corTexto
                   ),
                 ),
-
               ],)
             ),
             SizedBox(height: 16,),
